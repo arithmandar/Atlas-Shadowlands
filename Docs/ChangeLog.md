@@ -4,6 +4,9 @@
 
 # Changelog
 
+## v1.55.00 - 2026-12-01
+- TOC update to support WoW 12.1.7
+
 ## v1.54.04 - 2026-11-04
 - De Other Side maps revamped
 - Halls of Atonement maps revamped
