@@ -1,37 +1,44 @@
 name: Feature or improvement request
-description: Suggest a feature or improvement for Atlas core.
+description: Suggest a feature, map update, or improvement for this module or plugin.
 title: "[Suggestion]: "
 body:
   - type: markdown
     attributes:
       value: |
-        Thank you for helping improve Atlas!
+        Thank you for sharing your ideas!
 
-        Use this form to suggest a specific improvement to Atlas core, such as its shared interface, 
-        map navigation, settings, or integration with map modules and plugins.
-
-        For suggestions about a specific map module or plugin, please use its repository when possible.
-
-        If you are unsure which component is responsible, you may submit your suggestion here. 
-        You do not need to understand the internal architecture of Atlas.
+        Use this form for suggestions specifically related to the map module
+        or plugin maintained in this repository.
 
         Please search existing issues before submitting.
-        For open-ended ideas or broader conversations, use Discussions.
-        If an existing feature is not working correctly, use Bug report.
+        For broader Atlas ideas or open-ended conversations, please use
+        the Atlas community Discussions.
+
+        If existing map information or functionality is incorrect,
+        please use the Bug report form instead.
 
   - type: dropdown
-    id: suggestion-area
+    id: suggestion-type
     attributes:
-      label: Area of improvement
-      description: Select the closest match.
+      label: Type of suggestion
       options:
-        - Interface and usability
-        - Map selection, browsing, or navigation
-        - Settings and customization
-        - Map module or plugin integration
-        - Accessibility
+        - New map or additional map coverage
+        - Additional map information or annotations
+        - Plugin functionality
+        - Usability or accessibility
         - Localization or documentation
-        - Other or not sure
+        - Other
+    validations:
+      required: true
+
+  - type: input
+    id: affected-content
+    attributes:
+      label: Related map or feature
+      description: |
+        Name the map, zone, encounter, or feature involved.
+        If the suggestion applies to the whole module or plugin, enter "General".
+      placeholder: "Map, zone, encounter, or feature name"
     validations:
       required: true
 
@@ -41,8 +48,8 @@ body:
       label: What would this improve?
       description: |
         Describe the need, limitation, or use case behind your suggestion.
-        Explain what you are trying to accomplish and who would benefit.
-      placeholder: "When using Atlas, I would like to..."
+        Explain who would benefit and how.
+      placeholder: "When using this module or plugin, I would like to..."
     validations:
       required: true
 
@@ -61,26 +68,20 @@ body:
     attributes:
       label: Relevant WoW version or game flavor
       description: |
-        If relevant, specify Retail, Classic Era, a Classic progression release, or another game variant.
-        Leave this blank if the suggestion is not specific to a game version.
-
-  - type: textarea
-    id: related-components
-    attributes:
-      label: Related map modules or plugins
-      description: |
-        If the suggestion involves particular Atlas map modules or plugins, list them here.
+        If relevant, specify Retail, Classic Era, a Classic progression
+        release, or another game variant.
 
   - type: textarea
     id: alternatives
     attributes:
-      label: Alternatives or workarounds
+      label: Alternatives considered
       description: |
-        Describe any existing workarounds or other approaches you have considered.
+        Describe any workarounds or other approaches you have considered.
 
   - type: textarea
     id: additional-context
     attributes:
-      label: Screenshots and additional context
+      label: References and additional context
       description: |
-        Add screenshots, mockups, examples, or links to related issues or discussions that help explain the suggestion.
+        Add screenshots, mockups, reference links, or examples that
+        help explain the suggestion.
